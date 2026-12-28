@@ -1,0 +1,12 @@
+[
+  {
+    "name": "body",
+    "type": "any",
+    "label": "Body"
+  },
+  {
+    "name": "statusCode",
+    "type": "number",
+    "label": "Status Code"
+  }
+]

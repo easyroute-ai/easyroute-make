@@ -1,0 +1,10 @@
+{
+  "id": "chatcmpl-fixture-only",
+  "requested_model": "deepseek-v4.1-flash",
+  "model": "deepseek-v4.1-flash",
+  "content": "Example synthetic draft.",
+  "finish_reason": "stop",
+  "prompt_tokens": 14,
+  "completion_tokens": 5,
+  "total_tokens": 19
+}

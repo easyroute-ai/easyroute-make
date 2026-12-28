@@ -1,0 +1,20 @@
+[
+  {
+    "key": "chat",
+    "label": "Create a Chat Completion",
+    "type": "Action",
+    "description": "Creates a text-only chat completion with the selected model and returns its content and usage."
+  },
+  {
+    "key": "models",
+    "label": "List Models",
+    "type": "Search",
+    "description": "Lists model identifiers returned by the EasyRoute API."
+  },
+  {
+    "key": "universal",
+    "label": "Make an API Call",
+    "type": "Universal",
+    "description": "Performs an authorized request to a versioned EasyRoute API endpoint."
+  }
+]

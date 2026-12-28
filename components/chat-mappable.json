@@ -1,0 +1,56 @@
+[
+  {
+    "name": "model",
+    "type": "text",
+    "label": "Model ID",
+    "required": true,
+    "default": "deepseek-v4.1-flash",
+    "help": "Exact text chat ID from List Models or EasyRoute documentation. Check availability and model permissions."
+  },
+  {
+    "name": "messages",
+    "label": "Messages",
+    "type": "array",
+    "required": true,
+    "spec": [
+      {
+        "name": "role",
+        "label": "Role",
+        "type": "select",
+        "required": true,
+        "options": [
+          {
+            "label": "System",
+            "value": "system"
+          },
+          {
+            "label": "User",
+            "value": "user"
+          },
+          {
+            "label": "Assistant",
+            "value": "assistant"
+          }
+        ]
+      },
+      {
+        "name": "content",
+        "label": "Content",
+        "type": "text",
+        "required": true
+      }
+    ]
+  },
+  {
+    "name": "max_completion_tokens",
+    "type": "uinteger",
+    "label": "Maximum Completion Tokens",
+    "required": true,
+    "default": 200,
+    "validate": {
+      "min": 1,
+      "max": 8192
+    },
+    "help": "The amount generated is capped; actual usage is billed separately."
+  }
+]

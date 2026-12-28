@@ -1,0 +1,42 @@
+[
+  {
+    "name": "id",
+    "type": "text",
+    "label": "Completion ID"
+  },
+  {
+    "name": "requested_model",
+    "type": "text",
+    "label": "Requested Model"
+  },
+  {
+    "name": "model",
+    "type": "text",
+    "label": "Response Model"
+  },
+  {
+    "name": "content",
+    "type": "text",
+    "label": "Content"
+  },
+  {
+    "name": "finish_reason",
+    "type": "text",
+    "label": "Finish Reason"
+  },
+  {
+    "name": "prompt_tokens",
+    "type": "number",
+    "label": "Input Tokens"
+  },
+  {
+    "name": "completion_tokens",
+    "type": "number",
+    "label": "Output Tokens"
+  },
+  {
+    "name": "total_tokens",
+    "type": "number",
+    "label": "Total Tokens"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "easyroute",
+  "label": "EasyRoute",
+  "description": "Connects Make to the EasyRoute AI API gateway for text generation and model discovery.",
+  "theme": "#F59A12",
+  "language": "English",
+  "audience": "Global",
+  "appLogo": null,
+  "brandReferenceLogo": "assets/logo-original-approved.png"
+}

@@ -1,0 +1,48 @@
+{
+  "url": "/v1/chat/completions",
+  "method": "POST",
+  "type": "json",
+  "body": {
+    "model": "{{parameters.model}}",
+    "messages": "{{parameters.messages}}",
+    "max_completion_tokens": "{{parameters.max_completion_tokens}}",
+    "stream": false,
+    "easyroute": {
+      "timeout_ms": 90000
+    }
+  },
+  "response": {
+    "valid": "{{statusCode === 200 && !body.error && body.model === parameters.model && body.choices[1].message.content != null && length(body.choices[1].message.content) > 0 && !body.choices[1].message.tool_calls}}",
+    "error": {
+      "message": "EasyRoute request failed (HTTP {{statusCode}}). Check the request and gateway logs.",
+      "401": {
+        "message": "EasyRoute rejected the API key."
+      },
+      "403": {
+        "message": "EasyRoute rejected this API key or model permission."
+      },
+      "402": {
+        "message": "EasyRoute may require a funded balance. Check gateway billing."
+      },
+      "429": {
+        "message": "EasyRoute rate limit reached. Verify limits and review retry behavior."
+      },
+      "500": {
+        "message": "EasyRoute or its model provider returned a server error."
+      },
+      "200": {
+        "message": "Unexpected EasyRoute response. Review the request and gateway logs."
+      }
+    },
+    "output": {
+      "id": "{{body.id}}",
+      "requested_model": "{{parameters.model}}",
+      "model": "{{body.model}}",
+      "content": "{{body.choices[1].message.content}}",
+      "finish_reason": "{{body.choices[1].finish_reason}}",
+      "prompt_tokens": "{{body.usage.prompt_tokens}}",
+      "completion_tokens": "{{body.usage.completion_tokens}}",
+      "total_tokens": "{{body.usage.total_tokens}}"
+    }
+  }
+}

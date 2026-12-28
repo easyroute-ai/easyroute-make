@@ -1,0 +1,43 @@
+{
+  "url": "https://api.easyroute.space/v1/models",
+  "method": "GET",
+  "headers": {
+    "authorization": "Bearer {{parameters.apiKey}}",
+    "accept": "application/json"
+  },
+  "followRedirects": false,
+  "followAllRedirects": false,
+  "response": {
+    "valid": "{{statusCode === 200 && !body.error && body.data != null}}",
+    "error": {
+      "message": "EasyRoute request failed (HTTP {{statusCode}}). Check the request and gateway logs.",
+      "401": {
+        "message": "EasyRoute rejected the API key."
+      },
+      "403": {
+        "message": "EasyRoute rejected this API key or model permission."
+      },
+      "402": {
+        "message": "EasyRoute may require a funded balance. Check gateway billing."
+      },
+      "429": {
+        "message": "EasyRoute rate limit reached. Verify limits and review retry behavior."
+      },
+      "500": {
+        "message": "EasyRoute or its model provider returned a server error."
+      },
+      "200": {
+        "message": "Unexpected EasyRoute response. Review the request and gateway logs."
+      }
+    }
+  },
+  "log": {
+    "sanitize": [
+      "request.headers.authorization",
+      "request.body.messages",
+      "response.body.choices",
+      "response.body.error",
+      "response.headers.set-cookie"
+    ]
+  }
+}

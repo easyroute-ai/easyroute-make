@@ -1,0 +1,12 @@
+[
+  {
+    "name": "id",
+    "label": "Model ID",
+    "type": "text"
+  },
+  {
+    "name": "object",
+    "label": "Object",
+    "type": "text"
+  }
+]
