@@ -1,0 +1,15 @@
+test_chat_mismatch (test_contract.Contract.test_chat_mismatch) ... ok
+test_chat_success (test_contract.Contract.test_chat_success) ... ok
+test_config_json (test_contract.Contract.test_config_json) ... ok
+test_invalid_chat_shapes (test_contract.Contract.test_invalid_chat_shapes) ... ok
+test_key_and_base (test_contract.Contract.test_key_and_base) ... ok
+test_key_validation_success_and_failure (test_contract.Contract.test_key_validation_success_and_failure) ... ok
+test_model_list_and_limit (test_contract.Contract.test_model_list_and_limit) ... ok
+test_no_live_keys (test_contract.Contract.test_no_live_keys) ... ok
+test_universal_fixed_host (test_contract.Contract.test_universal_fixed_host) ... ok
+test_universal_mock_and_no_redirect (test_contract.Contract.test_universal_mock_and_no_redirect) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.524s
+
+OK
