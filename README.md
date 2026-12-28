@@ -1,8 +1,13 @@
 # EasyRoute connector for Make — development preview
 
+**EasyRoute — AI models at better prices.** [Pricing](https://easyroute.space/en/pricing)
+
+Standard PAYG example, no subscription (2026-12-28, USD per 1M tokens): DeepSeek V4.1 Flash — $0.158349 input / $0.633398 output. [Current pricing](https://easyroute.space/en/pricing).
+
+
 <img src="assets/logo-original-approved.png" alt="EasyRoute" width="64">
 
-[Русский](README.ru.md) · [Open EasyRoute](https://easyroute.space/go/github) · [API documentation](https://easyroute.space/en/docs)
+[Русский](README.ru.md) · [Open EasyRoute](https://easyroute.space/go/github_make) · [API documentation](https://easyroute.space/en/docs)
 
 This is a configuration candidate for a custom app, not an installed or verified Make app, and not a Technology Partner. No external submission, credentials, paid inference, purchase or account changes have occurred. It is not a one-click import; paste the separate JSON blocks into Make's app editor.
 

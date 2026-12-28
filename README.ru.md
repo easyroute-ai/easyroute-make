@@ -1,8 +1,13 @@
 # EasyRoute для Make — предварительная версия
 
+**EasyRoute — сервис выгодных ИИ-моделей.** [Тарифы](https://easyroute.space/en/pricing)
+
+Пример обычного тарифа PAYG без подписки (29.12.2026, USD за 1 млн токенов): DeepSeek V4.1 Flash — $0.158349 вход / $0.633398 выход. [Актуальные тарифы](https://easyroute.space/en/pricing).
+
+
 <img src="assets/logo-original-approved.png" alt="EasyRoute" width="64">
 
-[English](README.md) · [Открыть EasyRoute](https://easyroute.space/go/github) · [Документация API](https://easyroute.space/en/docs)
+[English](README.md) · [Открыть EasyRoute](https://easyroute.space/go/github_make) · [Документация API](https://easyroute.space/en/docs)
 
 Статус: проект конфигурации Custom App, не установлен, не прошёл проверку Make. EasyRoute не заявляется партнёром Make. Оплата, реальные ключи, внешняя отправка и публикация не выполнялись.
 
